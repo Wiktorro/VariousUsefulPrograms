@@ -12,6 +12,8 @@ set print array on
 set print array-indexes on
 # RTTI polymorphic analysis
 set print object on
+# add them to dispay of class objs 
+set print static-members on
 # mute LWP lines
 set print thread-events off
 # Remap build-time prefix /opt/source to the actual workspace location.
