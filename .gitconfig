@@ -28,6 +28,7 @@
 #
 	diffSmall = "! git diff --ignore-cr-at-eol --word-diff=porcelain $@ | awk -v red="$(tput setaf 1)" -v green="$(tput setaf 2)" -v reset="$(tput sgr0)" -f ~/worddiff.awk ## "
 	fetchMaster = fetch origin main
+	fetchremote = "!git fetch -q origin $1:$1 #" 
 	logCurrent = log -n1
 	log1line = log --format='%C(auto)%h%C(reset) %C(auto)%d%C(reset) %s %C(italic green)(%cr)%C(reset)' -n3
 	pushQuiet = "!git push -q --set-upstream $@ 2>&1 | sed -e 's/^remote: //' | grep . #"
