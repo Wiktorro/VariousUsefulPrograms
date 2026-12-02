@@ -73,3 +73,4 @@
 	version = 2
 [pull]
 	rebase = true
+[includeIf "hasconfig:remote.*.url:git@r7.*/**"] # see https://git-scm.com/docs/git-config#Documentation/git-config.txt-includeIfconditionpath
