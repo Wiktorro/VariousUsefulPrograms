@@ -35,6 +35,7 @@
 	stashPrint = stash show -p
 	stl = !git status --short --no-ahead-behind --show-stash && git log1line
 	switchLastPrev = switch @{-2}
+	switchRemote = "!git fetchremote $1 && git switch $1 #"
 
 
 #
