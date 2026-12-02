@@ -72,4 +72,5 @@
 [protocol]
 	version = 2
 [pull]
+	default = current
 	rebase = true
