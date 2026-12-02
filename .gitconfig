@@ -30,6 +30,7 @@
 	fetchMaster = fetch origin main
 	logCurrent = log -n1
 	log1line = log --format='%C(auto)%h%C(reset) %C(auto)%d%C(reset) %s %C(italic green)(%cr)%C(reset)' -n3
+	pullMaster = pull origin master
 	pushQuiet = "!git push -q --set-upstream $@ 2>&1 | sed -e 's/^remote: //' | grep . #"
 	showPrev = show HEAD^ --ignore-cr-at-eol
 	stashPrint = stash show -p
