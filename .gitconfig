@@ -12,6 +12,7 @@
 	branchListLastPrev = rev-parse --abbrev-ref @{-2}
 	branchRemove = "!git branch --remote -d ${1} ; git push origin --delete ${1} #"
 	branchRemoveLast = branch -d @{-1}
+	branchRemoveLastPrev = branch -d @{-2}
 	checkoutPrev = checkout HEAD^
 	cleann = clean -fdx
 	cloneSmall = clone --tags --single-branch --depth=100
