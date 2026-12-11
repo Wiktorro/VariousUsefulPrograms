@@ -10,7 +10,7 @@
 		&& git rev-parse --abbrev-ref origin/HEAD \
 		| sed 's#origin/##'" ## print the default branch of this repo, first command asks the remote if the default branch was changed
 	branchListLastPrev = rev-parse --abbrev-ref @{-2}
-	branchRemove = "!git branch --remote -d ${1} ; git push origin --delete ${1} #"
+	branchRemove = "!git branch --remote -d ${@} ; git push origin --delete"
 	branchRemoveLast = branch -d @{-1}
 	checkoutPrev = checkout HEAD^
 	cleann = clean -fdx
@@ -29,7 +29,7 @@
 	diffSmall = "! git diff --ignore-cr-at-eol --word-diff=porcelain $@ | awk -v red="$(tput setaf 1)" -v green="$(tput setaf 2)" -v reset="$(tput sgr0)" -f ~/worddiff.awk ## "
 	fetchMaster = fetch origin main
 	logCurrent = log -n1
-	log1line = log --format='%C(auto)%h%C(reset) %C(auto)%d%C(reset) %s %C(italic green)(%cr)%C(reset)' -n3
+	log1line = log --format='%C(auto)%h%C(reset) %C(auto)%d%C(reset) %s %C(italic green)(%cr)%C(reset) %C(cyan)%an%C(reset)' -n3
 	pullMaster = pull origin master
 	pushQuiet = "!git push -q --set-upstream $@ 2>&1 | sed -e 's/^remote: //' | grep . #"
 	showPrev = show HEAD^ --ignore-cr-at-eol
@@ -47,6 +47,7 @@
 [core]
 	autocrlf = input
 	editor = nano -c
+	excludesFile = gitignore
 	fileMode = false
 [completion]
 [credential]
