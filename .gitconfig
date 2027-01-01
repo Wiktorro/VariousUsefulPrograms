@@ -15,6 +15,7 @@
 	branchRemoveLastPrev = branch -d @{-2}
 	checkoutPrev = checkout HEAD^
 	cleann = clean -fdx
+	cleannQuiet = cleann -q
 	cloneSmall = clone --tags --single-branch --depth=100
 	configEditGlobal = !git config --global --edit
 	configEditLocal = config --edit --local
